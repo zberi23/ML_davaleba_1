@@ -12,7 +12,6 @@ Kaggle-ის კონკურსი სახლების ფასის 
 
 - model_experiment.ipynb - ძირითადი notebook სადაც cleaning, feature engineering, selection და training არის
 - model_inference.ipynb - registry-დან მოდელის ჩატვირთვა და test-ზე პრედიქტი
-- data/train.csv, data/test.csv - kaggle მონაცემები
 - README.md
 
 ## Feature Engineering
@@ -87,11 +86,3 @@ XGBoost ავირჩიე, ყველაზე დაბალი RMSE დ
 - R²: 0.9060
 - Kaggle: 0.13318
 - 58 ფიჩერი robust set-იდან
-
-## გაშვება
-
-```
-pip install pandas numpy scikit-learn xgboost mlflow dagshub scipy matplotlib seaborn
-```
-
-kaggle-დან train.csv და test.csv data/ ფოლდერში, მერე experiment notebook გაუშვით და ბოლოს inference.
